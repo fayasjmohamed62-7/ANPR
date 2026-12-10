@@ -1,0 +1,16 @@
+@"
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+*.db
+*.sqlite3
+*.log
+*.pt
+*.onnx
+storage/
+logs/
+weights/
+.pytest_cache/
+"@ | Set-Content .gitignore

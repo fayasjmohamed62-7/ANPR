@@ -1,0 +1,6 @@
+
+path: "Z:/ANPR/BACKEND/PROJECT-BLACK/backend/datasets/synthetic"
+train: images/train
+val: images/val
+names:
+  0: test_marker
